@@ -31,8 +31,8 @@ x install rmlint
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -47,7 +47,7 @@ x install rmlint
 
 ## 流行度
 
-- **Star**: 2,486 · **Fork**: 160 · **开放 issue**: 511 · **贡献者**: 80
+- **Star**: 2,487 · **Fork**: 160 · **开放 issue**: 511 · **贡献者**: 80
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install rmlint
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 5 | 0 | 0 | 4 | 0 |
-| last60d | 2026-10-01 | 2 | 7 | 1 | 0 | 4 | 7 |
-| 90d | 2026-09-01 | 3 | 34 | 1 | 0 | 6 | 48 |
-| last180d | 2026-06-03 | 3 | 56 | 1 | 1 | 12 | 210 |
-| 360d | 2025-12-05 | 3 | 59 | 1 | 4 | 17 | 213 |
-| last720d | 2024-12-10 | 4 | 97 | 2 | 27 | 33 | 361 |
+| 30d | 2026-11-01 | 1 | 4 | 0 | 0 | 4 | 0 |
+| last60d | 2026-10-02 | 2 | 7 | 1 | 0 | 4 | 7 |
+| 90d | 2026-09-02 | 3 | 33 | 1 | 0 | 6 | 48 |
+| last180d | 2026-06-04 | 3 | 56 | 1 | 1 | 12 | 210 |
+| 360d | 2025-12-06 | 3 | 59 | 1 | 4 | 17 | 213 |
+| last720d | 2024-12-11 | 4 | 97 | 2 | 27 | 33 | 361 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ rmlint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T11:13:26Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:30:17Z._
