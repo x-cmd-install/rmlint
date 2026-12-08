@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,488 · **Forks**: 160 · **Open issues**: 511 · **Contributors**: 80
+- **Stars**: 2,490 · **Forks**: 161 · **Open issues**: 511 · **Contributors**: 80
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 3 | 0 | 0 | 3 | 0 |
-| last60d | 2026-10-07 | 2 | 7 | 1 | 0 | 4 | 0 |
-| 90d | 2026-09-07 | 3 | 25 | 1 | 0 | 5 | 0 |
-| last180d | 2026-06-09 | 3 | 56 | 1 | 1 | 12 | 0 |
-| 360d | 2025-12-11 | 3 | 59 | 1 | 4 | 16 | 0 |
-| last720d | 2024-12-16 | 4 | 96 | 2 | 27 | 33 | 361 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last60d | 2026-10-09 | 2 | 7 | 1 | 0 | 4 | 7 |
+| 90d | 2026-09-09 | 3 | 16 | 1 | 0 | 4 | 15 |
+| last180d | 2026-06-11 | 3 | 56 | 1 | 1 | 12 | 210 |
+| 360d | 2025-12-13 | 3 | 59 | 1 | 4 | 16 | 213 |
+| last720d | 2024-12-18 | 4 | 96 | 2 | 27 | 33 | 361 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rmlint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:18:28Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:36:32Z._
