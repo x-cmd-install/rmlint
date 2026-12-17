@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-17 | 2 | 7 | 4 | 0 | 4 | 7 |
-| 90d | 2026-09-17 | 3 | 10 | 4 | 0 | 4 | 9 |
-| last180d | 2026-06-19 | 3 | 56 | 4 | 1 | 11 | 210 |
-| 360d | 2025-12-21 | 3 | 58 | 4 | 4 | 15 | 212 |
-| last720d | 2024-12-26 | 4 | 96 | 5 | 27 | 33 | 361 |
+| 30d | 2026-11-17 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-18 | 2 | 7 | 4 | 0 | 4 | 7 |
+| 90d | 2026-09-18 | 3 | 9 | 4 | 0 | 4 | 9 |
+| last180d | 2026-06-20 | 3 | 56 | 4 | 1 | 11 | 210 |
+| 360d | 2025-12-22 | 3 | 58 | 4 | 4 | 15 | 212 |
+| last720d | 2024-12-27 | 4 | 96 | 5 | 27 | 33 | 361 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rmlint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:07:35Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T11:03:26Z._
